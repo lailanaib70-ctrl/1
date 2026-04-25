@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palais de Bouskoura | Luxury Moroccan Weddings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink: #f8d7da;
+            --dark-pink: #f0b4bb;
+            --gold: #d4af37;
+            --white: #ffffff;
+            --text: #4a4a4a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text);
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--gold);
+        }
+
+        /* --- Sidebar Navigation --- */
+        nav {
+            position: fixed;
+            right: 0;
+            top: 0;
+            height: 100vh;
+            width: 250px;
+            background: rgba(255, 255, 255, 0.95);
+            border-left: 3px solid var(--gold);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--gold);
+            font-weight: 600;
+            margin: 20px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--dark-pink);
+            transform: translateX(-5px);
+        }
+
+        /* --- Page Sections --- */
+        section {
+            min-height: 100vh;
+            width: calc(100% - 250px);
+            padding: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        /* --- Page 1: Home --- */
+        #home {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1543831818-4981442f4c42?auto=format&fit=crop&q=80&w=2000'); /* Placeholder for Moroccan Castle */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 3rem;
+            border: 2px solid var(--gold);
+            padding: 10px 30px;
+            margin-bottom: 20px;
+            display: inline-block;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .slogan {
+            font-size: 1.5rem;
+            font-style: italic;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        /* --- Page 2: Services --- */
+        #services {
+            background-color: var(--white);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: var(--pink);
+            padding: 30px;
+            border-radius: 15px;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        /* --- Page 3: Pricing & Process --- */
+        #details {
+            background-color: #fff9f9;
+        }
+
+        .info-container {
+            border: 1px solid var(--gold);
+            padding: 40px;
+            background: white;
+            position: relative;
+        }
+
+        .info-container::before {
+            content: "✧";
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            font-size: 2rem;
+            color: var(--gold);
+            background: #fff9f9;
+            padding: 0 10px;
+        }
+
+        /* --- Page 4: Booking --- */
+        #booking {
+            background: var(--pink);
+            align-items: center;
+        }
+
+        form {
+            width: 100%;
+            max-width: 600px;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        button {
+            background: var(--gold);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: var(--dark-pink);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav { width: 100%; height: auto; bottom: 0; top: auto; flex-direction: row; flex-wrap: wrap; }
+            section { width: 100%; padding: 40px; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#details">Prices & Location</a>
+        <a href="#booking">Book Now</a>
+    </nav>
+
+    <!-- Page 1: Home -->
+    <section id="home">
+        <div class="header-content">
+            <div class="logo">PB</div>
+            <h1>PALAIS DE BOUSKOURA</h1>
+            <p class="slogan">Where Moroccan Tradition Meets Modern Luxury</p>
+        </div>
+    </section>
+
+    <!-- Page 2: Services -->
+    <section id="services">
+        <h2>A Royal Experience</h2>
+        <div class="grid">
+            <div class="service-card">
+                <h3>Catering & Menus</h3>
+                <p>Exquisite Moroccan feasts featuring Mechoui, royal pastilla, and artisanal mint tea ceremonies.</p>
+            </div>
+            <div class="service-card">
+                <h3>Traditional Music</h3>
+                <p>Authentic Gnawa, Andalusian orchestras, and modern DJs to keep the night alive.</p>
+            </div>
+            <div class="service-card">
+                <h3>Table & Decor</h3>
+                <p>Gold-trimmed settings, silk linens, and bespoke floral arrangements from the gardens of Bouskoura.</p>
+            </div>
+            <div class="service-card">
+                <h3>Guest Management</h3>
+                <p>Luxury invitations, valet parking, and 5-star concierge services for your VIP guests.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3: Details & Process -->
+    <section id="details">
+        <div class="info-container">
+            <h2>The Wedding Journey</h2>
+            <p>Located in the lush greenery of **Bouskoura**, our planning process is seamless. From the initial consultation to the final "I do," we handle every detail.</p>
+            
+            <br>
+            <h3>Investment</h3>
+            <p>Packages start from 150,000 MAD, tailored to your specific vision and guest count.</p>
+            
+            <br>
+            <h3>Location</h3>
+            <p>Route de Bouskoura, Casablanca-Settat. A private oasis of tranquility.</p>
+        </div>
+    </section>
+
+    <!-- Page 4: Booking -->
+    <section id="booking">
+        <h2>Secure Your Date</h2>
+        <p>Let us make your dream Moroccan wedding a reality.</p>
+        <br>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <select>
+                <option>Estimated Guest Count</option>
+                <option>50 - 150</option>
+                <option>150 - 300</option>
+                <option>300+</option>
+            </select>
+            <textarea rows="4" placeholder="Tell us about your dream wedding..."></textarea>
+            <button type="submit">Request a Consultation</button>
+        </form>
+    </section>
+
+</body>
+</html>
